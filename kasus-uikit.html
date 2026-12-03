@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roblox UI &amp; GUI System Kit — Galeri Sistem Full | Remike Dev</title>
+<meta name="description" content="Portofolio Wiranata Sutoyo (Remike Dev): UI/UX designer dan game/web developer. Studi kasus redesign SATUSEHAT & MRT Jakarta, game Roblox Mount Nyong (156 rb+ visits), dan Kirax Spoof untuk Roblox Studio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Space+Mono:wght@400;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="i18n.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html">Remike<span>Dev</span></a>
+  <nav class="site-nav" aria-label="Navigasi utama">
+    <a href="index.html">Beranda</a>
+    <a href="index.html#proyek">Proyek</a>
+    <a href="index.html#keahlian">Keahlian</a>
+    <a href="index.html#tentang">Tentang</a>
+    <a href="index.html#kontak">Kontak</a>
+  </nav>
+  <div class="language-switcher notranslate" translate="no">
+    <label class="language-label" for="language-mode">🌐 Bahasa</label>
+    <select id="language-mode" class="language-select" aria-label="Language / Bahasa">
+      <option value="id">Indonesia</option>
+      <option value="en">English</option>
+      <option value="other">Bahasa lain / Other language</option>
+    </select>
+    <select id="google-language" class="language-select" aria-label="Google Translate language" hidden></select>
+    <div id="google_translate_element" aria-hidden="true"></div>
+  </div>
+</header>
+<div class="tape" aria-hidden="true"><span>Studi kasus full * Remike Dev * UI/UX * Game Dev * Studi kasus full * Remike Dev * UI/UX * Game Dev *</span></div>
+<main class="kasus-wrap">
+  <div class="kasus-head">
+    <a class="btn btn-ghost" href="index.html#proyek">← Semua proyek</a>
+    <p class="hero-kicker" style="margin-top:18px">SISTEM UI ROBLOX — GALERI FULL</p>
+    <h1>Roblox UI &amp; GUI System Kit</h1>
+    <p class="hero-sub">Library sistem UI game Roblox yang saya kurasi, pasang, dan wiring sendiri di Roblox Studio — tersimpan sebagai place library ROBLOX UI DAN GUI KIT, fondasi antarmuka untuk game-game yang saya bangun.</p>
+    <p class="hero-sub">👇 Ini galeri enam sistem utamanya — scroll aja, tiap sistem ada pratinjau tampilannya dan penjelasan singkatnya.</p>
+  </div>
+
+  <section>
+    <h2>Sakura Clash UI Kit</h2>
+    <p class="hero-sub">Kit UI game terlengkap di library: 12 layar StarterGui — home, shop, season pass, quest, summon, inventory, loadout, emote, friends, mail, units, dan settings — ditopang 12 skrip server. Summon gacha dengan pity 80 dan sistem 50/50 dihitung di server, premium pass dan gifting berjalan lintas server, dan semua data game rapi di ModuleScript.</p>
+    <div class="kasus-deck">
+      <img src="img/uikit-1.webp" alt="Galeri Roblox UI & GUI System Kit — Sakura Clash UI Kit, layar Home dengan tab, season pass, dan daftar unit — bagian 1 dari 6" decoding="async">
+    </div>
+  </section>
+
+  <section style="margin-top:38px">
+    <h2>UIPack Ready-to-Use HUD</h2>
+    <p class="hero-sub">Paket ekonomi simulator yang utuh: HUD, store, gift, trade dua pemain dengan verifikasi ulang inventory sebelum swap, rebirth, spin wheel, daily, kode redeem yang divalidasi server, skill tree, stock shop, dan leaderboard. Semua aksi pemain lewat satu RemoteFunction server bernama Action, jadi tidak ada manipulasi dari client.</p>
+    <div class="kasus-deck">
+      <img src="img/uikit-2.webp" alt="Galeri Roblox UI & GUI System Kit — UIPack Ready-to-Use HUD, jendela Store dan leaderboard Top Cash — bagian 2 dari 6" loading="lazy" decoding="async">
+    </div>
+  </section>
+
+  <section style="margin-top:38px">
+    <h2>Nametag Kit</h2>
+    <p class="hero-sub">Sistem nametag di atas kepala pemain: badge role, bendera negara, indikator mic voice-chat yang menyala live, dan custom tag. Panel admin role-nya berkunci rank — bukan backdoor: tidak ada yang bisa mengubah role sendiri atau pemain berpangkat lebih tinggi, dan semua nama tag difilter TextService.</p>
+    <div class="kasus-deck">
+      <img src="img/uikit-3.webp" alt="Galeri Roblox UI & GUI System Kit — Nametag Kit, tag role di atas kepala pemain dan panel Roles — bagian 3 dari 6" loading="lazy" decoding="async">
+    </div>
+  </section>
+
+  <section style="margin-top:38px">
+    <h2>Top Donators</h2>
+    <p class="hero-sub">Papan donasi 3D ala game PLS DONATE: podium donatur teratas, daftar donasi terbaru, dan efek perayaan bertingkat — sampai event nuke dan starfall untuk donasi 10.000 Robux. ProcessReceipt-nya didedupe lewat DataStore, jadi satu pembayaran tidak pernah tercatat dua kali.</p>
+    <div class="kasus-deck">
+      <img src="img/uikit-4.webp" alt="Galeri Roblox UI & GUI System Kit — Top Donators, podium donatur dan pilihan nominal donasi — bagian 4 dari 6" loading="lazy" decoding="async">
+    </div>
+  </section>
+
+  <section style="margin-top:38px">
+    <h2>Frostbite Christmas Kit</h2>
+    <p class="hero-sub">Kit musiman Natal yang lengkap: HUD bertema salju, kalender Advent dengan klaim hadiah yang divalidasi tanggalnya di server, shelf shop, backpack, dan pencarian hadiah tersembunyi. Bukti library ini juga menampung sistem musiman, bukan cuma UI simulator sepanjang tahun.</p>
+    <div class="kasus-deck">
+      <img src="img/uikit-5.webp" alt="Galeri Roblox UI & GUI System Kit — Frostbite Christmas Kit, kalender Advent dan Shelf Shop — bagian 5 dari 6" loading="lazy" decoding="async">
+    </div>
+  </section>
+
+  <section style="margin-top:38px">
+    <h2>HUD Kit</h2>
+    <p class="hero-sub">HUD simulator ringan dari UIverse: menu kiri berisi Shop, Rewards, Daily, Codes, Wheel, Gift, dan Settings, counter Cash, plus panel penawaran yang berputar di sisi kanan. Semua pembelian diproses HUDServer di server dengan ProcessReceipt yang benar.</p>
+    <div class="kasus-deck">
+      <img src="img/uikit-6.webp" alt="Galeri Roblox UI & GUI System Kit — HUD Kit, menu kiri, jendela Codes, dan penawaran terbatas — bagian 6 dari 6" loading="lazy" decoding="async">
+    </div>
+  </section>
+
+  <nav class="kasus-nav" aria-label="Studi kasus lain">
+    <a class="btn btn-ghost" href="kasus-roblox.html">← Roblox Mountain Adventure — Mount Nyong</a>
+    <a class="btn btn-primary" href="kasus-organisasikita.html">Lanjut: Organisasikita →</a>
+  </nav>
+</main>
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <p>© <span id="year">2026</span> Remike Dev — Wiranata Sutoyo</p>
+    <p><a href="index.html#top">Kembali ke atas ↑</a></p>
+  </div>
+</footer>
+</body>
+</html>
