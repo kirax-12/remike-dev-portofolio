@@ -446,3 +446,52 @@ main { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
 .kasus-deck { border: 2px solid #111; box-shadow: 8px 8px 0 #111; background: #111; }
 .kasus-deck img { display: block; width: 100%; height: auto; }
 .kasus-nav { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top: 26px; }
+
+/* ===== Pengalih bahasa (ID / EN / Google Translate) ===== */
+.site-header { flex-wrap: wrap; }
+.language-switcher { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.language-label {
+  font-family: "Space Mono", ui-monospace, monospace;
+  font-weight: 700;
+  font-size: 0.82rem;
+  background: var(--yellow);
+  border: var(--border);
+  border-radius: 999px;
+  padding: 5px 12px;
+  box-shadow: var(--shadow-sm);
+  white-space: nowrap;
+}
+.language-select {
+  font: inherit;
+  font-weight: 700;
+  font-size: 0.9rem;
+  background: var(--surface);
+  color: var(--ink);
+  border: var(--border);
+  border-radius: 999px;
+  padding: 7px 12px;
+  box-shadow: var(--shadow-sm);
+  max-width: 240px;
+  cursor: pointer;
+}
+.language-select:hover { background: var(--yellow); }
+#google_translate_element {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+/* Sembunyikan banner & gadget bawaan Google Translate agar layout tetap bersih. */
+.goog-te-banner-frame.skiptranslate,
+.goog-te-gadget-icon,
+#goog-gt-tt,
+.goog-te-balloon-frame { display: none !important; }
+body { top: 0 !important; overflow-x: clip; }
+html { overflow-x: clip; }
+.goog-text-highlight { background: none !important; box-shadow: none !important; }
+@media (max-width: 640px) {
+  .language-switcher { width: 100%; }
+  .language-select { flex: 1 1 auto; max-width: none; }
+}

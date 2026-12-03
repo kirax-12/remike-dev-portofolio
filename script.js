@@ -13,7 +13,9 @@ function applyFilter(name) {
     c.style.display = match ? "" : "none";
     if (match) shown++;
   });
-  counter.textContent = `Menampilkan ${shown} dari ${cards.length} proyek`;
+  counter.textContent = window.RemikeI18n
+    ? window.RemikeI18n.formatProjectCount(shown, cards.length)
+    : `Menampilkan ${shown} dari ${cards.length} proyek`;
   chips.forEach((ch) => ch.classList.toggle("active", ch.dataset.filter === name));
 }
 

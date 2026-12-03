@@ -9,6 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Space+Mono:wght@400;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script src="i18n.js"></script>
 </head>
 <body>
 <header class="site-header">
@@ -20,6 +21,16 @@
     <a href="index.html#tentang">Tentang</a>
     <a href="index.html#kontak">Kontak</a>
   </nav>
+  <div class="language-switcher notranslate" translate="no">
+    <label class="language-label" for="language-mode">🌐 Bahasa</label>
+    <select id="language-mode" class="language-select" aria-label="Language / Bahasa">
+      <option value="id">Indonesia</option>
+      <option value="en">English</option>
+      <option value="other">Bahasa lain / Other language</option>
+    </select>
+    <select id="google-language" class="language-select" aria-label="Google Translate language" hidden></select>
+    <div id="google_translate_element" aria-hidden="true"></div>
+  </div>
 </header>
 <div class="tape" aria-hidden="true"><span>Studi kasus full * Remike Dev * UI/UX * Game Dev * Studi kasus full * Remike Dev * UI/UX * Game Dev *</span></div>
 <main class="kasus-wrap">
