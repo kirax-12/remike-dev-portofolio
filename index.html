@@ -78,19 +78,21 @@
     <p class="project-count" id="project-count"></p>
     <div class="project-list">
 
-      <article class="project project-featured" data-cat="desktop">
+      <article class="project" data-cat="game">
+        <img class="case-img" src="img/roblox-1.webp" alt="Deck Roblox Mountain Adventure Game" loading="lazy">
         <div class="project-head">
-          <h3>Kirax Spoof</h3>
-          <span class="tag">Aplikasi Desktop</span>
+          <h3>Roblox Mountain Adventure</h3>
+          <span class="tag">Game</span>
         </div>
-        <p>Aplikasi untuk menukar asset di Roblox Studio — animasi, suara, decal, mesh, dan video — dari satu tempat, tanpa bolak-balik membuka banyak jendela. Dibangun dengan Tauri, Rust, dan React, lengkap dengan auto-update dan antarmuka 4 bahasa.</p>
+        <p>Game petualangan pendakian gunung di Roblox yang saya rancang dan kembangkan sendiri dari konsep sampai rilis: mekanik gameplay pendakian, arsitektur kode Luau berorientasi objek (OOP), dan sistem inventory berbasis DataStore.</p>
         <ul class="project-points">
-          <li>Fork dan rebrand penuh dari ISpooferMotion V2 (GPL-3.0, kredit kreator asli dipertahankan)</li>
-          <li>Plugin pendamping untuk Roblox Studio: KiraxSpoof.rbxmx</li>
-          <li>Rilis publik di GitHub dengan nama package <code>kiraxspoof</code></li>
+          <li><strong>156.000+ kunjungan</strong> pemain dengan rating positif 87%</li>
+          <li>Optimasi performa 60 FPS untuk pemain mobile</li>
         </ul>
-        <p class="project-meta">Rust · TypeScript · React · Tauri · Vite</p>
-        <a class="project-link" href="https://github.com/kirax-12/KiraxSpoof" target="_blank" rel="noopener">Buka repository →</a>
+        <p class="project-meta">Roblox Studio · Luau · DataStore · Game Design</p>
+        <div class="project-links">
+          <a class="project-link demo" href="kasus-roblox.html">📖 Lihat screenshot full →</a>
+        </div>
       </article>
 
       <article class="project project-featured" data-cat="uiux">
@@ -128,20 +130,16 @@
         </div>
       </article>
 
-      <article class="project" data-cat="game">
-        <img class="case-img" src="img/roblox-1.webp" alt="Deck Roblox Mountain Adventure Game" loading="lazy">
+      <article class="project" data-cat="web">
         <div class="project-head">
-          <h3>Roblox Mountain Adventure</h3>
-          <span class="tag">Game</span>
+          <h3>Ajaia Docs</h3>
+          <span class="tag">Web App</span>
         </div>
-        <p>Game petualangan pendakian gunung di Roblox yang saya rancang dan kembangkan sendiri dari konsep sampai rilis: mekanik gameplay pendakian, arsitektur kode Luau berorientasi objek (OOP), dan sistem inventory berbasis DataStore.</p>
-        <ul class="project-points">
-          <li><strong>156.000+ kunjungan</strong> pemain dengan rating positif 87%</li>
-          <li>Optimasi performa 60 FPS untuk pemain mobile</li>
-        </ul>
-        <p class="project-meta">Roblox Studio · Luau · DataStore · Game Design</p>
+        <p>Editor dokumen kolaboratif bergaya Google Docs yang dibangun full-stack untuk asesmen Product Engineer Ajaia: rich text, impor berkas .txt/.md menjadi dokumen yang bisa diedit, berbagi dokumen dengan peran Owner/Editor/Viewer, autosave, dan data yang persisten di database cloud. Lolos 12 pengujian otomatis dan live untuk direview.</p>
+        <p class="project-meta">Express · Node.js · SQLite/Turso · Vercel</p>
         <div class="project-links">
-          <a class="project-link demo" href="kasus-roblox.html">📖 Lihat screenshot full →</a>
+          <a class="project-link demo" href="https://ajaia-docs-mu-five.vercel.app" target="_blank" rel="noopener">Lihat proyek →</a>
+          <a class="project-link" href="https://github.com/kirax-12/ajaia-docs" target="_blank" rel="noopener">Buka repository →</a>
         </div>
       </article>
 
@@ -155,6 +153,146 @@
         <p class="project-meta">Sistem Informasi · Database Architecture · Responsive UI/UX</p>
         <div class="project-links">
           <a class="project-link demo" href="kasus-organisasikita.html">📖 Lihat studi kasus full →</a>
+        </div>
+      </article>
+
+      <article class="project project-featured" data-cat="desktop">
+        <div class="project-head">
+          <h3>Kirax Spoof</h3>
+          <span class="tag">Aplikasi Desktop</span>
+        </div>
+        <p>Aplikasi untuk menukar asset di Roblox Studio — animasi, suara, decal, mesh, dan video — dari satu tempat, tanpa bolak-balik membuka banyak jendela. Dibangun dengan Tauri, Rust, dan React, lengkap dengan auto-update dan antarmuka 4 bahasa.</p>
+        <ul class="project-points">
+          <li>Fork dan rebrand penuh dari ISpooferMotion V2 (GPL-3.0, kredit kreator asli dipertahankan)</li>
+          <li>Plugin pendamping untuk Roblox Studio: KiraxSpoof.rbxmx</li>
+          <li>Rilis publik di GitHub dengan nama package <code>kiraxspoof</code></li>
+        </ul>
+        <p class="project-meta">Rust · TypeScript · React · Tauri · Vite</p>
+        <a class="project-link" href="https://github.com/kirax-12/KiraxSpoof" target="_blank" rel="noopener">Buka repository →</a>
+      </article>
+
+      <article class="project" data-cat="uiux">
+        <div class="project-head">
+          <h3>Remike Analytics</h3>
+          <span class="tag">UI/UX</span>
+        </div>
+        <p>Dashboard analytics game Roblox ala Creator Hub: statistik visits, pemain aktif, pendapatan Robux, dan retention untuk 4 game, chart interaktif dengan tooltip hover, dan filter rentang 7/30/90 hari. Front-end dengan data contoh yang digenerate deterministik.</p>
+        <p class="project-meta">JavaScript · Canvas API</p>
+        <div class="project-links">
+          <a class="project-link demo" href="https://kirax-12.github.io/roblox-analytics/" target="_blank" rel="noopener">Lihat proyek →</a>
+          <a class="project-link" href="https://github.com/kirax-12/roblox-analytics" target="_blank" rel="noopener">Buka repository →</a>
+        </div>
+      </article>
+      <article class="project" data-cat="tools">
+        <div class="project-head">
+          <h3>DompetKu</h3>
+          <span class="tag">Tools</span>
+        </div>
+        <p>Aplikasi keuangan pribadi: catat pemasukan dan pengeluaran, pantau grafik pengeluaran mingguan dan per kategori, kejar target tabungan dengan progress bar, dan ekspor semua data ke CSV. Semua data tersimpan lokal di browser, tidak dikirim ke mana-mana.</p>
+        <p class="project-meta">JavaScript · Canvas · localStorage</p>
+        <div class="project-links">
+          <a class="project-link demo" href="https://kirax-12.github.io/dompetku/" target="_blank" rel="noopener">Lihat proyek →</a>
+          <a class="project-link" href="https://github.com/kirax-12/dompetku" target="_blank" rel="noopener">Buka repository →</a>
+        </div>
+      </article>
+      <article class="project" data-cat="web">
+        <div class="project-head">
+          <h3>SakuCatat</h3>
+          <span class="tag">Web App</span>
+        </div>
+        <p>Aplikasi pencatat pengeluaran pribadi: tambah, edit, dan hapus transaksi pemasukan atau pengeluaran, lihat ringkasan total per bulan, dan grafik donut pengeluaran per kategori. Dibangun dengan React + TypeScript; semua data tersimpan di browser (localStorage) tanpa server.</p>
+        <p class="project-meta">React · TypeScript · Vite · localStorage</p>
+        <div class="project-links">
+          <a class="project-link demo" href="https://github.com/kirax-12/remike-expense-tracker" target="_blank" rel="noopener">Lihat proyek →</a>
+          <a class="project-link" href="https://github.com/kirax-12/remike-expense-tracker" target="_blank" rel="noopener">Buka repository →</a>
+        </div>
+      </article>
+      <article class="project" data-cat="web">
+        <div class="project-head">
+          <h3>Catatan Pengeluaran</h3>
+          <span class="tag">Web App</span>
+        </div>
+        <p>Aplikasi web untuk mencatat pemasukan dan pengeluaran harian: saldo dan total dihitung otomatis dalam Rupiah, riwayat bisa difilter per kategori, ada ringkasan pengeluaran per kategori, dan data tersimpan di browser (localStorage) tanpa server.</p>
+        <p class="project-meta">HTML · CSS · JavaScript · localStorage</p>
+        <div class="project-links">
+          <a class="project-link demo" href="https://kirax-12.github.io/catatan-pengeluaran/" target="_blank" rel="noopener">Lihat proyek →</a>
+          <a class="project-link" href="https://github.com/kirax-12/catatan-pengeluaran" target="_blank" rel="noopener">Buka repository →</a>
+        </div>
+      </article>
+      <article class="project" data-cat="devtools">
+        <div class="project-head">
+          <h3>Ulverse UI Kit</h3>
+          <span class="tag">DevTools</span>
+        </div>
+        <p>Katalog UI kit buat game Roblox dari komunitas Ulverse: 12 komponen siap pakai — tombol glossy, frame shop, inventory, HUD, sampai dialog NPC — lengkap dengan preview visual ala UI Roblox dan kode Luau siap salin per komponen.</p>
+        <p class="project-meta">Luau · HTML/CSS · JavaScript</p>
+        <div class="project-links">
+          <a class="project-link demo" href="https://kirax-12.github.io/ulverse-ui-kit/" target="_blank" rel="noopener">Lihat proyek →</a>
+          <a class="project-link" href="https://github.com/kirax-12/ulverse-ui-kit" target="_blank" rel="noopener">Buka repository →</a>
+        </div>
+      </article>
+      <article class="project" data-cat="web">
+        <div class="project-head">
+          <h3>Dashboard Cuaca</h3>
+          <span class="tag">Web App</span>
+        </div>
+        <p>Dashboard cuaca real-time untuk kota mana pun di dunia, memakai API Open-Meteo yang gratis tanpa API key: cuaca saat ini, kelembapan, angin, plus prakiraan 7 hari dengan peluang hujan. Kode cuaca diterjemahkan ke Bahasa Indonesia.</p>
+        <p class="project-meta">JavaScript · Fetch API · Open-Meteo</p>
+        <div class="project-links">
+          <a class="project-link demo" href="https://kirax-12.github.io/dashboard-cuaca/" target="_blank" rel="noopener">Lihat proyek →</a>
+          <a class="project-link" href="https://github.com/kirax-12/dashboard-cuaca" target="_blank" rel="noopener">Buka repository →</a>
+        </div>
+      </article>
+
+      <article class="project" data-cat="web">
+        <div class="project-head">
+          <h3>Remike Weather</h3>
+          <span class="tag">Web App</span>
+        </div>
+        <p>Dashboard cuaca untuk kota-kota di Indonesia memakai data Open-Meteo: kondisi saat ini, prakiraan 7 hari, dan grafik suhu per jam, semua label dalam Bahasa Indonesia. JavaScript murni tanpa framework, dilengkapi pencarian kota dan ingatan kota terakhir yang dibuka.</p>
+        <p class="project-meta">JavaScript · Fetch API · Open-Meteo</p>
+        <div class="project-links">
+          <a class="project-link demo" href="https://github.com/kirax-12/remike-weather" target="_blank" rel="noopener">Lihat proyek →</a>
+          <a class="project-link" href="https://github.com/kirax-12/remike-weather" target="_blank" rel="noopener">Buka repository →</a>
+        </div>
+      </article>
+
+      <article class="project" data-cat="web">
+        <div class="project-head">
+          <h3>Catatan Markdown</h3>
+          <span class="tag">Web App</span>
+        </div>
+        <p>Aplikasi catatan dengan editor Markdown dan pratinjau langsung berdampingan. Catatan tersimpan otomatis di browser, bisa diunduh sebagai file .md atau disalin sebagai HTML.</p>
+        <p class="project-meta">JavaScript · marked · localStorage</p>
+        <div class="project-links">
+          <a class="project-link demo" href="https://kirax-12.github.io/markdown-notes/" target="_blank" rel="noopener">Lihat proyek →</a>
+          <a class="project-link" href="https://github.com/kirax-12/markdown-notes" target="_blank" rel="noopener">Buka repository →</a>
+        </div>
+      </article>
+
+      <article class="project" data-cat="web">
+        <div class="project-head">
+          <h3>Landing Page Kedai Kopi</h3>
+          <span class="tag">Landing Page</span>
+        </div>
+        <p>Contoh landing page untuk UMKM kedai kopi "Kopi Senja": menu interaktif dengan keranjang belanja, total harga otomatis, dan tombol pesan yang menyusun pesanan langsung ke WhatsApp. Template siap diganti nama, menu, dan nomor kedai asli.</p>
+        <p class="project-meta">HTML · CSS · JavaScript</p>
+        <div class="project-links">
+          <a class="project-link demo" href="https://kirax-12.github.io/landing-page-kedai-kopi/" target="_blank" rel="noopener">Lihat proyek →</a>
+          <a class="project-link" href="https://github.com/kirax-12/landing-page-kedai-kopi" target="_blank" rel="noopener">Buka repository →</a>
+        </div>
+      </article>
+
+      <article class="project" data-cat="tools">
+        <div class="project-head">
+          <h3>Portfolio Builder</h3>
+          <span class="tag">Tools</span>
+        </div>
+        <p>Bikin website portofolio tanpa ngoding: isi form, lihat preview-nya berubah langsung, pilih dari 3 template dan 5 warna aksen, lalu unduh hasilnya sebagai satu file HTML yang siap di-upload ke mana saja.</p>
+        <p class="project-meta">JavaScript · Blob Download</p>
+        <div class="project-links">
+          <a class="project-link demo" href="https://kirax-12.github.io/portfolio-builder/" target="_blank" rel="noopener">Lihat proyek →</a>
+          <a class="project-link" href="https://github.com/kirax-12/portfolio-builder" target="_blank" rel="noopener">Buka repository →</a>
         </div>
       </article>
 
@@ -175,30 +313,84 @@
         </div>
       </article>
 
-      <article class="project" data-cat="tools">
+      <article class="project" data-cat="web">
         <div class="project-head">
-          <h3>Pembuat Twibbon</h3>
-          <span class="tag">Tools</span>
+          <h3>KataKita</h3>
+          <span class="tag">Game</span>
         </div>
-        <p>Pasang foto ke frame twibbon langsung di browser: pilih frame bawaan (merah putih, ulang tahun, wisuda) atau upload frame PNG dari panitia, geser dan zoom foto sampai pas, lalu unduh PNG 1080×1080. Tanpa watermark.</p>
+        <p>Game tebak kata gaya Wordle versi Bahasa Indonesia: tebak kata 5 huruf dalam 6 kesempatan dari kamus berisi 280+ kata. Ada mode harian — kata yang sama untuk semua pemain di tanggal yang sama — dan mode acak, lengkap dengan statistik kemenangan, streak, dan bagikan hasil dalam grid emoji.</p>
+        <p class="project-meta">React · TypeScript · Vite</p>
+        <div class="project-links">
+          <a class="project-link demo" href="https://github.com/kirax-12/remike-katakita" target="_blank" rel="noopener">Lihat proyek →</a>
+          <a class="project-link" href="https://github.com/kirax-12/remike-katakita" target="_blank" rel="noopener">Buka repository →</a>
+        </div>
+      </article>
+
+      <article class="project" data-cat="web">
+        <div class="project-head">
+          <h3>KetikCepat</h3>
+          <span class="tag">Web App</span>
+        </div>
+        <p>Tes kecepatan mengetik dengan kalimat Bahasa Indonesia: skor WPM dan akurasi dihitung real-time per karakter selama 60 detik, tempel teks dimatikan supaya hasilnya jujur, dan rekor terbaik tersimpan di browser sebagai riwayat.</p>
+        <p class="project-meta">React · TypeScript · Vite</p>
+        <div class="project-links">
+          <a class="project-link demo" href="https://github.com/kirax-12/remike-ketik" target="_blank" rel="noopener">Lihat proyek →</a>
+          <a class="project-link" href="https://github.com/kirax-12/remike-ketik" target="_blank" rel="noopener">Buka repository →</a>
+        </div>
+      </article>
+
+      <article class="project" data-cat="game">
+        <div class="project-head">
+          <h3>Tes Kecepatan Ngetik</h3>
+          <span class="tag">Game</span>
+        </div>
+        <p>Ukur kecepatan mengetik dalam Bahasa Indonesia: mode 30/60 detik, skor WPM dan akurasi langsung, verdict lucu di akhir, dan kartu hasil PNG yang bisa dibagikan ke story.</p>
         <p class="project-meta">JavaScript · Canvas API</p>
         <div class="project-links">
-          <a class="project-link demo" href="https://kirax-12.github.io/pembuat-twibbon/" target="_blank" rel="noopener">Lihat proyek →</a>
-          <a class="project-link" href="https://github.com/kirax-12/pembuat-twibbon" target="_blank" rel="noopener">Buka repository →</a>
+          <a class="project-link demo" href="https://kirax-12.github.io/tes-kecepatan-ngetik/" target="_blank" rel="noopener">Lihat proyek →</a>
+          <a class="project-link" href="https://github.com/kirax-12/tes-kecepatan-ngetik" target="_blank" rel="noopener">Buka repository →</a>
         </div>
       </article>
-      <article class="project" data-cat="kalkulator">
+
+      <article class="project" data-cat="devtools">
         <div class="project-head">
-          <h3>Kalkulator Weton</h3>
-          <span class="tag">Kalkulator</span>
+          <h3>Luau DevDocs</h3>
+          <span class="tag">DevTools</span>
         </div>
-        <p>Cek weton Jawa dari tanggal lahir: hari + pasaran, neptu, watak menurut primbon, umur detail sampai ke hari, total hari hidup, zodiak, dan hitung mundur ulang tahun berikutnya. Jangkarnya hari Proklamasi: Jumat Legi.</p>
+        <p>Perpustakaan snippet sistem Roblox berbahasa Indonesia: DataStore aman, leaderstats, round system, teleport antar tempat, kode redeem, sampai cek anti-exploit dasar. Sepuluh sistem lengkap dengan penjelasan poin demi poin dan kode siap tempel.</p>
+        <p class="project-meta">Luau · JavaScript</p>
+        <div class="project-links">
+          <a class="project-link demo" href="https://kirax-12.github.io/luau-devdocs/" target="_blank" rel="noopener">Lihat proyek →</a>
+          <a class="project-link" href="https://github.com/kirax-12/luau-devdocs" target="_blank" rel="noopener">Buka repository →</a>
+        </div>
+      </article>
+
+      <article class="project" data-cat="web">
+        <div class="project-head">
+          <h3>Remike DevKit</h3>
+          <span class="tag">Web App</span>
+        </div>
+        <p>Empat alat bantu dalam satu aplikasi web: konverter terbilang yang mengubah angka menjadi kata (termasuk mode Rupiah lengkap dengan sen), formatter dan validator JSON, encode/decode Base64 yang aman untuk teks UTF-8, dan konverter warna HEX, RGB, dan HSL dengan pratinjau langsung.</p>
+        <p class="project-meta">React · TypeScript · Vite</p>
+        <div class="project-links">
+          <a class="project-link demo" href="https://github.com/kirax-12/remike-devkit" target="_blank" rel="noopener">Lihat proyek →</a>
+          <a class="project-link" href="https://github.com/kirax-12/remike-devkit" target="_blank" rel="noopener">Buka repository →</a>
+        </div>
+      </article>
+
+      <article class="project" data-cat="devtools">
+        <div class="project-head">
+          <h3>DevTools Suite</h3>
+          <span class="tag">DevTools</span>
+        </div>
+        <p>Lima alat kecil yang sering dicari developer: formatter JSON, encoder/decoder Base64, generator UUID, generator password dengan indikator kekuatan, dan konverter timestamp Unix. Semua dalam satu halaman.</p>
         <p class="project-meta">JavaScript</p>
         <div class="project-links">
-          <a class="project-link demo" href="https://kirax-12.github.io/kalkulator-weton/" target="_blank" rel="noopener">Lihat proyek →</a>
-          <a class="project-link" href="https://github.com/kirax-12/kalkulator-weton" target="_blank" rel="noopener">Buka repository →</a>
+          <a class="project-link demo" href="https://kirax-12.github.io/devtools-suite/" target="_blank" rel="noopener">Lihat proyek →</a>
+          <a class="project-link" href="https://github.com/kirax-12/devtools-suite" target="_blank" rel="noopener">Buka repository →</a>
         </div>
       </article>
+
       <article class="project" data-cat="kalkulator">
         <div class="project-head">
           <h3>Kalkulator Gaji Bersih</h3>
@@ -211,18 +403,33 @@
           <a class="project-link" href="https://github.com/kirax-12/kalkulator-gaji" target="_blank" rel="noopener">Buka repository →</a>
         </div>
       </article>
-      <article class="project" data-cat="devtools">
+
+      <article class="project" data-cat="kalkulator">
         <div class="project-head">
-          <h3>Generator README</h3>
-          <span class="tag">DevTools</span>
+          <h3>Kalkulator KPR</h3>
+          <span class="tag">Kalkulator</span>
         </div>
-        <p>Bikin README.md GitHub dalam semenit: isi form nama proyek, fitur, dan teknologi — keluar markdown rapi dengan pratinjau langsung ala GitHub, tombol salin, dan unduh file jadi.</p>
+        <p>Simulasi cicilan rumah: isi harga properti, uang muka, bunga, dan tenor — keluar cicilan per bulan, total bunga, dan tabel rincian pokok vs bunga per tahun sampai lunas.</p>
         <p class="project-meta">JavaScript</p>
         <div class="project-links">
-          <a class="project-link demo" href="https://kirax-12.github.io/readme-generator/" target="_blank" rel="noopener">Lihat proyek →</a>
-          <a class="project-link" href="https://github.com/kirax-12/readme-generator" target="_blank" rel="noopener">Buka repository →</a>
+          <a class="project-link demo" href="https://kirax-12.github.io/kalkulator-kpr/" target="_blank" rel="noopener">Lihat proyek →</a>
+          <a class="project-link" href="https://github.com/kirax-12/kalkulator-kpr" target="_blank" rel="noopener">Buka repository →</a>
         </div>
       </article>
+
+      <article class="project" data-cat="kalkulator">
+        <div class="project-head">
+          <h3>Kalkulator Weton</h3>
+          <span class="tag">Kalkulator</span>
+        </div>
+        <p>Cek weton Jawa dari tanggal lahir: hari + pasaran, neptu, watak menurut primbon, umur detail sampai ke hari, total hari hidup, zodiak, dan hitung mundur ulang tahun berikutnya. Jangkarnya hari Proklamasi: Jumat Legi.</p>
+        <p class="project-meta">JavaScript</p>
+        <div class="project-links">
+          <a class="project-link demo" href="https://kirax-12.github.io/kalkulator-weton/" target="_blank" rel="noopener">Lihat proyek →</a>
+          <a class="project-link" href="https://github.com/kirax-12/kalkulator-weton" target="_blank" rel="noopener">Buka repository →</a>
+        </div>
+      </article>
+
       <article class="project" data-cat="devtools">
         <div class="project-head">
           <h3>Data Dummy Indonesia</h3>
@@ -235,81 +442,30 @@
           <a class="project-link" href="https://github.com/kirax-12/data-dummy-generator" target="_blank" rel="noopener">Buka repository →</a>
         </div>
       </article>
+
       <article class="project" data-cat="tools">
         <div class="project-head">
-          <h3>Cek Nomor HP</h3>
+          <h3>Konverter Mata Uang</h3>
           <span class="tag">Tools</span>
         </div>
-        <p>Tempel nomor asing yang nelpon: formatnya dibereskan ke +62, operatornya dikenali (Telkomsel, Indosat, XL, Tri, Smartfren), lalu cek pemiliknya lewat WhatsApp, Truecaller, dan Google sekali klik.</p>
+        <p>Konversi 12 mata uang dengan kurs live yang diperbarui harian, termasuk Rupiah. Ada tombol tukar arah, chip pasangan populer, dan keterangan tanggal kurs biar tidak salah pakai angka lama.</p>
+        <p class="project-meta">JavaScript · Fetch API · ExchangeRate API</p>
+        <div class="project-links">
+          <a class="project-link demo" href="https://kirax-12.github.io/konverter-mata-uang/" target="_blank" rel="noopener">Lihat proyek →</a>
+          <a class="project-link" href="https://github.com/kirax-12/konverter-mata-uang" target="_blank" rel="noopener">Buka repository →</a>
+        </div>
+      </article>
+
+      <article class="project" data-cat="devtools">
+        <div class="project-head">
+          <h3>Generator README</h3>
+          <span class="tag">DevTools</span>
+        </div>
+        <p>Bikin README.md GitHub dalam semenit: isi form nama proyek, fitur, dan teknologi — keluar markdown rapi dengan pratinjau langsung ala GitHub, tombol salin, dan unduh file jadi.</p>
         <p class="project-meta">JavaScript</p>
         <div class="project-links">
-          <a class="project-link demo" href="https://kirax-12.github.io/cek-nomor-hp/" target="_blank" rel="noopener">Lihat proyek →</a>
-          <a class="project-link" href="https://github.com/kirax-12/cek-nomor-hp" target="_blank" rel="noopener">Buka repository →</a>
-        </div>
-      </article>
-
-      <article class="project" data-cat="web">
-        <div class="project-head">
-          <h3>Ajaia Docs</h3>
-          <span class="tag">Web App</span>
-        </div>
-        <p>Editor dokumen kolaboratif bergaya Google Docs yang dibangun full-stack untuk asesmen Product Engineer Ajaia: rich text, impor berkas .txt/.md menjadi dokumen yang bisa diedit, berbagi dokumen dengan peran Owner/Editor/Viewer, autosave, dan data yang persisten di database cloud. Lolos 12 pengujian otomatis dan live untuk direview.</p>
-        <p class="project-meta">Express · Node.js · SQLite/Turso · Vercel</p>
-        <div class="project-links">
-          <a class="project-link demo" href="https://ajaia-docs-mu-five.vercel.app" target="_blank" rel="noopener">Lihat proyek →</a>
-          <a class="project-link" href="https://github.com/kirax-12/ajaia-docs" target="_blank" rel="noopener">Buka repository →</a>
-        </div>
-      </article>
-
-      <article class="project" data-cat="web">
-        <div class="project-head">
-          <h3>kirax-AI</h3>
-          <span class="tag">Eksperimen</span>
-        </div>
-        <p>Proyek eksperimen JavaScript untuk mencoba ide-ide AI secara langsung: prototipe cepat, diuji, lalu dipelajari hasilnya. Tempat saya mengasah JavaScript modern di luar proyek utama.</p>
-        <p class="project-meta">JavaScript</p>
-        <div class="project-links">
-          <a class="project-link demo" href="https://kirax-ai.vercel.app" target="_blank" rel="noopener">Lihat proyek →</a>
-          <a class="project-link" href="https://github.com/kirax-12/kirax-AI" target="_blank" rel="noopener">Buka repository →</a>
-        </div>
-      </article>
-
-      <article class="project" data-cat="web">
-        <div class="project-head">
-          <h3>Catatan Pengeluaran</h3>
-          <span class="tag">Web App</span>
-        </div>
-        <p>Aplikasi web untuk mencatat pemasukan dan pengeluaran harian: saldo dan total dihitung otomatis dalam Rupiah, riwayat bisa difilter per kategori, ada ringkasan pengeluaran per kategori, dan data tersimpan di browser (localStorage) tanpa server.</p>
-        <p class="project-meta">HTML · CSS · JavaScript · localStorage</p>
-        <div class="project-links">
-          <a class="project-link demo" href="https://kirax-12.github.io/catatan-pengeluaran/" target="_blank" rel="noopener">Lihat proyek →</a>
-          <a class="project-link" href="https://github.com/kirax-12/catatan-pengeluaran" target="_blank" rel="noopener">Buka repository →</a>
-        </div>
-      </article>
-
-      <article class="project" data-cat="web">
-        <div class="project-head">
-          <h3>Dashboard Cuaca</h3>
-          <span class="tag">Web App</span>
-        </div>
-        <p>Dashboard cuaca real-time untuk kota mana pun di dunia, memakai API Open-Meteo yang gratis tanpa API key: cuaca saat ini, kelembapan, angin, plus prakiraan 7 hari dengan peluang hujan. Kode cuaca diterjemahkan ke Bahasa Indonesia.</p>
-        <p class="project-meta">JavaScript · Fetch API · Open-Meteo</p>
-        <div class="project-links">
-          <a class="project-link demo" href="https://kirax-12.github.io/dashboard-cuaca/" target="_blank" rel="noopener">Lihat proyek →</a>
-          <a class="project-link" href="https://github.com/kirax-12/dashboard-cuaca" target="_blank" rel="noopener">Buka repository →</a>
-        </div>
-      </article>
-
-      <article class="project" data-cat="web">
-        <div class="project-head">
-          <h3>Landing Page Kedai Kopi</h3>
-          <span class="tag">Landing Page</span>
-        </div>
-        <p>Contoh landing page untuk UMKM kedai kopi "Kopi Senja": menu interaktif dengan keranjang belanja, total harga otomatis, dan tombol pesan yang menyusun pesanan langsung ke WhatsApp. Template siap diganti nama, menu, dan nomor kedai asli.</p>
-        <p class="project-meta">HTML · CSS · JavaScript</p>
-        <div class="project-links">
-          <a class="project-link demo" href="https://kirax-12.github.io/landing-page-kedai-kopi/" target="_blank" rel="noopener">Lihat proyek →</a>
-          <a class="project-link" href="https://github.com/kirax-12/landing-page-kedai-kopi" target="_blank" rel="noopener">Buka repository →</a>
+          <a class="project-link demo" href="https://kirax-12.github.io/readme-generator/" target="_blank" rel="noopener">Lihat proyek →</a>
+          <a class="project-link" href="https://github.com/kirax-12/readme-generator" target="_blank" rel="noopener">Buka repository →</a>
         </div>
       </article>
 
@@ -328,14 +484,14 @@
 
       <article class="project" data-cat="tools">
         <div class="project-head">
-          <h3>TikTok Downloader</h3>
+          <h3>PDF Tools</h3>
           <span class="tag">Tools</span>
         </div>
-        <p>Download video TikTok tanpa watermark: paste link, pilih kualitas HD atau standar, bisa juga ambil foto slideshow satu-satu dan audionya sebagai MP3. Tanpa install aplikasi, tanpa iklan pop-up.</p>
-        <p class="project-meta">JavaScript · Fetch API · TikWM API</p>
+        <p>Tiga alat PDF dalam satu halaman: gabungkan banyak PDF jadi satu, ambil halaman tertentu saja, dan ubah halaman PDF jadi gambar PNG. Diproses lokal di browser, file tidak ninggalin perangkat.</p>
+        <p class="project-meta">JavaScript · pdf-lib · PDF.js</p>
         <div class="project-links">
-          <a class="project-link demo" href="https://kirax-12.github.io/tiktok-downloader/" target="_blank" rel="noopener">Lihat proyek →</a>
-          <a class="project-link" href="https://github.com/kirax-12/tiktok-downloader" target="_blank" rel="noopener">Buka repository →</a>
+          <a class="project-link demo" href="https://kirax-12.github.io/pdf-tools/" target="_blank" rel="noopener">Lihat proyek →</a>
+          <a class="project-link" href="https://github.com/kirax-12/pdf-tools" target="_blank" rel="noopener">Buka repository →</a>
         </div>
       </article>
 
@@ -354,17 +510,41 @@
 
       <article class="project" data-cat="tools">
         <div class="project-head">
-          <h3>PDF Tools</h3>
+          <h3>TikTok Downloader</h3>
           <span class="tag">Tools</span>
         </div>
-        <p>Tiga alat PDF dalam satu halaman: gabungkan banyak PDF jadi satu, ambil halaman tertentu saja, dan ubah halaman PDF jadi gambar PNG. Diproses lokal di browser, file tidak ninggalin perangkat.</p>
-        <p class="project-meta">JavaScript · pdf-lib · PDF.js</p>
+        <p>Download video TikTok tanpa watermark: paste link, pilih kualitas HD atau standar, bisa juga ambil foto slideshow satu-satu dan audionya sebagai MP3. Tanpa install aplikasi, tanpa iklan pop-up.</p>
+        <p class="project-meta">JavaScript · Fetch API · TikWM API</p>
         <div class="project-links">
-          <a class="project-link demo" href="https://kirax-12.github.io/pdf-tools/" target="_blank" rel="noopener">Lihat proyek →</a>
-          <a class="project-link" href="https://github.com/kirax-12/pdf-tools" target="_blank" rel="noopener">Buka repository →</a>
+          <a class="project-link demo" href="https://kirax-12.github.io/tiktok-downloader/" target="_blank" rel="noopener">Lihat proyek →</a>
+          <a class="project-link" href="https://github.com/kirax-12/tiktok-downloader" target="_blank" rel="noopener">Buka repository →</a>
         </div>
       </article>
 
+      <article class="project" data-cat="tools">
+        <div class="project-head">
+          <h3>Cek Nomor HP</h3>
+          <span class="tag">Tools</span>
+        </div>
+        <p>Tempel nomor asing yang nelpon: formatnya dibereskan ke +62, operatornya dikenali (Telkomsel, Indosat, XL, Tri, Smartfren), lalu cek pemiliknya lewat WhatsApp, Truecaller, dan Google sekali klik.</p>
+        <p class="project-meta">JavaScript</p>
+        <div class="project-links">
+          <a class="project-link demo" href="https://kirax-12.github.io/cek-nomor-hp/" target="_blank" rel="noopener">Lihat proyek →</a>
+          <a class="project-link" href="https://github.com/kirax-12/cek-nomor-hp" target="_blank" rel="noopener">Buka repository →</a>
+        </div>
+      </article>
+      <article class="project" data-cat="tools">
+        <div class="project-head">
+          <h3>Pembuat Twibbon</h3>
+          <span class="tag">Tools</span>
+        </div>
+        <p>Pasang foto ke frame twibbon langsung di browser: pilih frame bawaan (merah putih, ulang tahun, wisuda) atau upload frame PNG dari panitia, geser dan zoom foto sampai pas, lalu unduh PNG 1080×1080. Tanpa watermark.</p>
+        <p class="project-meta">JavaScript · Canvas API</p>
+        <div class="project-links">
+          <a class="project-link demo" href="https://kirax-12.github.io/pembuat-twibbon/" target="_blank" rel="noopener">Lihat proyek →</a>
+          <a class="project-link" href="https://github.com/kirax-12/pembuat-twibbon" target="_blank" rel="noopener">Buka repository →</a>
+        </div>
+      </article>
       <article class="project" data-cat="tools">
         <div class="project-head">
           <h3>QR Generator</h3>
@@ -377,7 +557,18 @@
           <a class="project-link" href="https://github.com/kirax-12/qr-generator" target="_blank" rel="noopener">Buka repository →</a>
         </div>
       </article>
-
+      <article class="project" data-cat="devtools">
+        <div class="project-head">
+          <h3>Color Palette Generator</h3>
+          <span class="tag">DevTools</span>
+        </div>
+        <p>Generator palet warna harmonis: pencet spasi buat palet baru, kunci warna yang disuka, salin kode HEX satu-satu atau sebagai variabel CSS. Riwayat palet tersimpan di browser.</p>
+        <p class="project-meta">JavaScript · localStorage</p>
+        <div class="project-links">
+          <a class="project-link demo" href="https://kirax-12.github.io/color-palette-generator/" target="_blank" rel="noopener">Lihat proyek →</a>
+          <a class="project-link" href="https://github.com/kirax-12/color-palette-generator" target="_blank" rel="noopener">Buka repository →</a>
+        </div>
+      </article>
       <article class="project" data-cat="tools">
         <div class="project-head">
           <h3>Screenshot Beautifier</h3>
@@ -390,33 +581,6 @@
           <a class="project-link" href="https://github.com/kirax-12/screenshot-beautifier" target="_blank" rel="noopener">Buka repository →</a>
         </div>
       </article>
-
-      <article class="project" data-cat="devtools">
-        <div class="project-head">
-          <h3>DevTools Suite</h3>
-          <span class="tag">DevTools</span>
-        </div>
-        <p>Lima alat kecil yang sering dicari developer: formatter JSON, encoder/decoder Base64, generator UUID, generator password dengan indikator kekuatan, dan konverter timestamp Unix. Semua dalam satu halaman.</p>
-        <p class="project-meta">JavaScript</p>
-        <div class="project-links">
-          <a class="project-link demo" href="https://kirax-12.github.io/devtools-suite/" target="_blank" rel="noopener">Lihat proyek →</a>
-          <a class="project-link" href="https://github.com/kirax-12/devtools-suite" target="_blank" rel="noopener">Buka repository →</a>
-        </div>
-      </article>
-
-      <article class="project" data-cat="web">
-        <div class="project-head">
-          <h3>Catatan Markdown</h3>
-          <span class="tag">Web App</span>
-        </div>
-        <p>Aplikasi catatan dengan editor Markdown dan pratinjau langsung berdampingan. Catatan tersimpan otomatis di browser, bisa diunduh sebagai file .md atau disalin sebagai HTML.</p>
-        <p class="project-meta">JavaScript · marked · localStorage</p>
-        <div class="project-links">
-          <a class="project-link demo" href="https://kirax-12.github.io/markdown-notes/" target="_blank" rel="noopener">Lihat proyek →</a>
-          <a class="project-link" href="https://github.com/kirax-12/markdown-notes" target="_blank" rel="noopener">Buka repository →</a>
-        </div>
-      </article>
-
       <article class="project" data-cat="tools">
         <div class="project-head">
           <h3>Meme Generator</h3>
@@ -427,19 +591,6 @@
         <div class="project-links">
           <a class="project-link demo" href="https://kirax-12.github.io/meme-generator/" target="_blank" rel="noopener">Lihat proyek →</a>
           <a class="project-link" href="https://github.com/kirax-12/meme-generator" target="_blank" rel="noopener">Buka repository →</a>
-        </div>
-      </article>
-
-      <article class="project" data-cat="game">
-        <div class="project-head">
-          <h3>Tes Kecepatan Ngetik</h3>
-          <span class="tag">Game</span>
-        </div>
-        <p>Ukur kecepatan mengetik dalam Bahasa Indonesia: mode 30/60 detik, skor WPM dan akurasi langsung, verdict lucu di akhir, dan kartu hasil PNG yang bisa dibagikan ke story.</p>
-        <p class="project-meta">JavaScript · Canvas API</p>
-        <div class="project-links">
-          <a class="project-link demo" href="https://kirax-12.github.io/tes-kecepatan-ngetik/" target="_blank" rel="noopener">Lihat proyek →</a>
-          <a class="project-link" href="https://github.com/kirax-12/tes-kecepatan-ngetik" target="_blank" rel="noopener">Buka repository →</a>
         </div>
       </article>
 
@@ -471,19 +622,6 @@
 
       <article class="project" data-cat="tools">
         <div class="project-head">
-          <h3>Konverter Mata Uang</h3>
-          <span class="tag">Tools</span>
-        </div>
-        <p>Konversi 12 mata uang dengan kurs live yang diperbarui harian, termasuk Rupiah. Ada tombol tukar arah, chip pasangan populer, dan keterangan tanggal kurs biar tidak salah pakai angka lama.</p>
-        <p class="project-meta">JavaScript · Fetch API · ExchangeRate API</p>
-        <div class="project-links">
-          <a class="project-link demo" href="https://kirax-12.github.io/konverter-mata-uang/" target="_blank" rel="noopener">Lihat proyek →</a>
-          <a class="project-link" href="https://github.com/kirax-12/konverter-mata-uang" target="_blank" rel="noopener">Buka repository →</a>
-        </div>
-      </article>
-
-      <article class="project" data-cat="tools">
-        <div class="project-head">
           <h3>Pembuat Link WhatsApp</h3>
           <span class="tag">Tools</span>
         </div>
@@ -492,141 +630,6 @@
         <div class="project-links">
           <a class="project-link demo" href="https://kirax-12.github.io/wa-link-generator/" target="_blank" rel="noopener">Lihat proyek →</a>
           <a class="project-link" href="https://github.com/kirax-12/wa-link-generator" target="_blank" rel="noopener">Buka repository →</a>
-        </div>
-      </article>
-
-      <article class="project" data-cat="kalkulator">
-        <div class="project-head">
-          <h3>Kalkulator KPR</h3>
-          <span class="tag">Kalkulator</span>
-        </div>
-        <p>Simulasi cicilan rumah: isi harga properti, uang muka, bunga, dan tenor — keluar cicilan per bulan, total bunga, dan tabel rincian pokok vs bunga per tahun sampai lunas.</p>
-        <p class="project-meta">JavaScript</p>
-        <div class="project-links">
-          <a class="project-link demo" href="https://kirax-12.github.io/kalkulator-kpr/" target="_blank" rel="noopener">Lihat proyek →</a>
-          <a class="project-link" href="https://github.com/kirax-12/kalkulator-kpr" target="_blank" rel="noopener">Buka repository →</a>
-        </div>
-      </article>
-
-      <article class="project" data-cat="devtools">
-        <div class="project-head">
-          <h3>Color Palette Generator</h3>
-          <span class="tag">DevTools</span>
-        </div>
-        <p>Generator palet warna harmonis: pencet spasi buat palet baru, kunci warna yang disuka, salin kode HEX satu-satu atau sebagai variabel CSS. Riwayat palet tersimpan di browser.</p>
-        <p class="project-meta">JavaScript · localStorage</p>
-        <div class="project-links">
-          <a class="project-link demo" href="https://kirax-12.github.io/color-palette-generator/" target="_blank" rel="noopener">Lihat proyek →</a>
-          <a class="project-link" href="https://github.com/kirax-12/color-palette-generator" target="_blank" rel="noopener">Buka repository →</a>
-        </div>
-      </article>
-
-      <article class="project" data-cat="web">
-        <div class="project-head">
-          <h3>Website Portofolio</h3>
-          <span class="tag">Web</span>
-        </div>
-        <p>Situs yang sedang Anda baca. HTML dan CSS murni tanpa framework dan tanpa build step — ringan, cepat dimuat, dan mudah dirawat. Sengaja dibuat sederhana: isinya yang bicara, bukan efeknya.</p>
-        <p class="project-meta">HTML · CSS · JavaScript</p>
-        <a class="project-link" href="https://github.com/kirax-12/remike-dev-portofolio" target="_blank" rel="noopener">Buka repository →</a>
-      </article>
-      <article class="project" data-cat="devtools">
-        <div class="project-head">
-          <h3>Ulverse UI Kit</h3>
-          <span class="tag">DevTools</span>
-        </div>
-        <p>Katalog UI kit buat game Roblox dari komunitas Ulverse: 12 komponen siap pakai — tombol glossy, frame shop, inventory, HUD, sampai dialog NPC — lengkap dengan preview visual ala UI Roblox dan kode Luau siap salin per komponen.</p>
-        <p class="project-meta">Luau · HTML/CSS · JavaScript</p>
-        <div class="project-links">
-          <a class="project-link demo" href="https://kirax-12.github.io/ulverse-ui-kit/" target="_blank" rel="noopener">Lihat proyek →</a>
-          <a class="project-link" href="https://github.com/kirax-12/ulverse-ui-kit" target="_blank" rel="noopener">Buka repository →</a>
-        </div>
-      </article>
-      <article class="project" data-cat="devtools">
-        <div class="project-head">
-          <h3>Luau DevDocs</h3>
-          <span class="tag">DevTools</span>
-        </div>
-        <p>Perpustakaan snippet sistem Roblox berbahasa Indonesia: DataStore aman, leaderstats, round system, teleport antar tempat, kode redeem, sampai cek anti-exploit dasar. Sepuluh sistem lengkap dengan penjelasan poin demi poin dan kode siap tempel.</p>
-        <p class="project-meta">Luau · JavaScript</p>
-        <div class="project-links">
-          <a class="project-link demo" href="https://kirax-12.github.io/luau-devdocs/" target="_blank" rel="noopener">Lihat proyek →</a>
-          <a class="project-link" href="https://github.com/kirax-12/luau-devdocs" target="_blank" rel="noopener">Buka repository →</a>
-        </div>
-      </article>
-      <article class="project" data-cat="tools">
-        <div class="project-head">
-          <h3>Portfolio Builder</h3>
-          <span class="tag">Tools</span>
-        </div>
-        <p>Bikin website portofolio tanpa ngoding: isi form, lihat preview-nya berubah langsung, pilih dari 3 template dan 5 warna aksen, lalu unduh hasilnya sebagai satu file HTML yang siap di-upload ke mana saja.</p>
-        <p class="project-meta">JavaScript · Blob Download</p>
-        <div class="project-links">
-          <a class="project-link demo" href="https://kirax-12.github.io/portfolio-builder/" target="_blank" rel="noopener">Lihat proyek →</a>
-          <a class="project-link" href="https://github.com/kirax-12/portfolio-builder" target="_blank" rel="noopener">Buka repository →</a>
-        </div>
-      </article>
-      <article class="project" data-cat="tools">
-        <div class="project-head">
-          <h3>DompetKu</h3>
-          <span class="tag">Tools</span>
-        </div>
-        <p>Aplikasi keuangan pribadi: catat pemasukan dan pengeluaran, pantau grafik pengeluaran mingguan dan per kategori, kejar target tabungan dengan progress bar, dan ekspor semua data ke CSV. Semua data tersimpan lokal di browser, tidak dikirim ke mana-mana.</p>
-        <p class="project-meta">JavaScript · Canvas · localStorage</p>
-        <div class="project-links">
-          <a class="project-link demo" href="https://kirax-12.github.io/dompetku/" target="_blank" rel="noopener">Lihat proyek →</a>
-          <a class="project-link" href="https://github.com/kirax-12/dompetku" target="_blank" rel="noopener">Buka repository →</a>
-        </div>
-      </article>
-      <article class="project" data-cat="uiux">
-        <div class="project-head">
-          <h3>Remike Analytics</h3>
-          <span class="tag">UI/UX</span>
-        </div>
-        <p>Dashboard analytics game Roblox ala Creator Hub: statistik visits, pemain aktif, pendapatan Robux, dan retention untuk 4 game, chart interaktif dengan tooltip hover, dan filter rentang 7/30/90 hari. Front-end dengan data contoh yang digenerate deterministik.</p>
-        <p class="project-meta">JavaScript · Canvas API</p>
-        <div class="project-links">
-          <a class="project-link demo" href="https://kirax-12.github.io/roblox-analytics/" target="_blank" rel="noopener">Lihat proyek →</a>
-          <a class="project-link" href="https://github.com/kirax-12/roblox-analytics" target="_blank" rel="noopener">Buka repository →</a>
-        </div>
-      </article>
-
-      <article class="project" data-cat="web">
-        <div class="project-head">
-          <h3>SakuCatat</h3>
-          <span class="tag">Web App</span>
-        </div>
-        <p>Aplikasi pencatat pengeluaran pribadi: tambah, edit, dan hapus transaksi pemasukan atau pengeluaran, lihat ringkasan total per bulan, dan grafik donut pengeluaran per kategori. Dibangun dengan React + TypeScript; semua data tersimpan di browser (localStorage) tanpa server.</p>
-        <p class="project-meta">React · TypeScript · Vite · localStorage</p>
-        <div class="project-links">
-          <a class="project-link demo" href="https://github.com/kirax-12/remike-expense-tracker" target="_blank" rel="noopener">Lihat proyek →</a>
-          <a class="project-link" href="https://github.com/kirax-12/remike-expense-tracker" target="_blank" rel="noopener">Buka repository →</a>
-        </div>
-      </article>
-
-      <article class="project" data-cat="web">
-        <div class="project-head">
-          <h3>Remike DevKit</h3>
-          <span class="tag">Web App</span>
-        </div>
-        <p>Empat alat bantu dalam satu aplikasi web: konverter terbilang yang mengubah angka menjadi kata (termasuk mode Rupiah lengkap dengan sen), formatter dan validator JSON, encode/decode Base64 yang aman untuk teks UTF-8, dan konverter warna HEX, RGB, dan HSL dengan pratinjau langsung.</p>
-        <p class="project-meta">React · TypeScript · Vite</p>
-        <div class="project-links">
-          <a class="project-link demo" href="https://github.com/kirax-12/remike-devkit" target="_blank" rel="noopener">Lihat proyek →</a>
-          <a class="project-link" href="https://github.com/kirax-12/remike-devkit" target="_blank" rel="noopener">Buka repository →</a>
-        </div>
-      </article>
-
-      <article class="project" data-cat="web">
-        <div class="project-head">
-          <h3>Remike Weather</h3>
-          <span class="tag">Web App</span>
-        </div>
-        <p>Dashboard cuaca untuk kota-kota di Indonesia memakai data Open-Meteo: kondisi saat ini, prakiraan 7 hari, dan grafik suhu per jam, semua label dalam Bahasa Indonesia. JavaScript murni tanpa framework, dilengkapi pencarian kota dan ingatan kota terakhir yang dibuka.</p>
-        <p class="project-meta">JavaScript · Fetch API · Open-Meteo</p>
-        <div class="project-links">
-          <a class="project-link demo" href="https://github.com/kirax-12/remike-weather" target="_blank" rel="noopener">Lihat proyek →</a>
-          <a class="project-link" href="https://github.com/kirax-12/remike-weather" target="_blank" rel="noopener">Buka repository →</a>
         </div>
       </article>
 
@@ -645,28 +648,25 @@
 
       <article class="project" data-cat="web">
         <div class="project-head">
-          <h3>KetikCepat</h3>
-          <span class="tag">Web App</span>
+          <h3>kirax-AI</h3>
+          <span class="tag">Eksperimen</span>
         </div>
-        <p>Tes kecepatan mengetik dengan kalimat Bahasa Indonesia: skor WPM dan akurasi dihitung real-time per karakter selama 60 detik, tempel teks dimatikan supaya hasilnya jujur, dan rekor terbaik tersimpan di browser sebagai riwayat.</p>
-        <p class="project-meta">React · TypeScript · Vite</p>
+        <p>Proyek eksperimen JavaScript untuk mencoba ide-ide AI secara langsung: prototipe cepat, diuji, lalu dipelajari hasilnya. Tempat saya mengasah JavaScript modern di luar proyek utama.</p>
+        <p class="project-meta">JavaScript</p>
         <div class="project-links">
-          <a class="project-link demo" href="https://github.com/kirax-12/remike-ketik" target="_blank" rel="noopener">Lihat proyek →</a>
-          <a class="project-link" href="https://github.com/kirax-12/remike-ketik" target="_blank" rel="noopener">Buka repository →</a>
+          <a class="project-link demo" href="https://kirax-ai.vercel.app" target="_blank" rel="noopener">Lihat proyek →</a>
+          <a class="project-link" href="https://github.com/kirax-12/kirax-AI" target="_blank" rel="noopener">Buka repository →</a>
         </div>
       </article>
 
       <article class="project" data-cat="web">
         <div class="project-head">
-          <h3>KataKita</h3>
-          <span class="tag">Game</span>
+          <h3>Website Portofolio</h3>
+          <span class="tag">Web</span>
         </div>
-        <p>Game tebak kata gaya Wordle versi Bahasa Indonesia: tebak kata 5 huruf dalam 6 kesempatan dari kamus berisi 280+ kata. Ada mode harian — kata yang sama untuk semua pemain di tanggal yang sama — dan mode acak, lengkap dengan statistik kemenangan, streak, dan bagikan hasil dalam grid emoji.</p>
-        <p class="project-meta">React · TypeScript · Vite</p>
-        <div class="project-links">
-          <a class="project-link demo" href="https://github.com/kirax-12/remike-katakita" target="_blank" rel="noopener">Lihat proyek →</a>
-          <a class="project-link" href="https://github.com/kirax-12/remike-katakita" target="_blank" rel="noopener">Buka repository →</a>
-        </div>
+        <p>Situs yang sedang Anda baca. HTML dan CSS murni tanpa framework dan tanpa build step — ringan, cepat dimuat, dan mudah dirawat. Sengaja dibuat sederhana: isinya yang bicara, bukan efeknya.</p>
+        <p class="project-meta">HTML · CSS · JavaScript</p>
+        <a class="project-link" href="https://github.com/kirax-12/remike-dev-portofolio" target="_blank" rel="noopener">Buka repository →</a>
       </article>
 
     </div>
@@ -689,10 +689,10 @@
   <section id="tentang" class="section">
     <h2>Tentang</h2>
     <span class="section-sub">singkat aja ↓</span>
-    <p>Saya Wiranata Sutoyo, developer dari Indonesia yang bekerja dengan nama Remike Dev. Saya suka mengambil proyek open source yang sudah bagus, memahaminya sampai dalam, lalu mengembangkannya jadi sesuatu yang punya identitas sendiri — dengan tetap menghormati lisensi dan kredit pembuat aslinya.</p>
+    <p>Saya Wiranata Sutoyo, developer Indonesia di balik nama Remike Dev. Karya saya yang paling banyak dimainkan adalah Mount Nyong, game pendakian Roblox yang saya rancang dan bangun sendiri — 155.000+ kunjungan dengan rating 88%. Di UI/UX, saya merancang ulang aplikasi SATUSEHAT hingga skor usability-nya (SUS) naik dari 62 ke 84, dan menyederhanakan alur checkout MRT Jakarta sampai 40% lebih cepat.</p>
     <p>Saya lulusan S1 Sistem Informasi Universitas Esa Unggul — <strong>cumlaude, IPK 3,84, penerima beasiswa penuh</strong> — dengan sertifikasi UI/UX Design dari Startup Campus dan Luau Level Test level Pro dengan nilai sempurna 17/17 (Medium 16/16, Starter 15/16). Latar itu membentuk cara saya bekerja: mulai dari riset pengguna dan data, bukan tebak-tebakan.</p>
-    <p>Di luar coding, saya bereksperimen dengan konten video pendek dan otomasi pembuatan video.</p>
-    <p>Juga aktif di bidang AI: prompt engineering, pengembangan berbantuan AI, dan evaluasi/QA model AI (Micro1, Alignerr).</p>
+    <p>Di web, saya membangun aplikasi full-stack dengan React dan TypeScript — di antaranya RoBoard dan Ajaia Docs, editor dokumen kolaboratif yang sudah live dan bisa dicoba langsung. Saya juga bekerja di seputar AI: prompt engineering, evaluasi model bahasa (LLM evaluation) di Micro1 dan Alignerr, dan produksi konten AI untuk channel YouTube saya, Hamud.</p>
+    <p>Saat ini saya terbuka untuk kerja remote dan proyek freelance — kalau ada yang cocok, email adalah cara tercepat menghubungi saya.</p>
   </section>
 
   <section id="kontak" class="section">
