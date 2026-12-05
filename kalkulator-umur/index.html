@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kalkulator Umur &amp; Anak — Remike Dev</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#FFF8EC; --ink:#111111; --yellow:#FFD23F; --pink:#FF90E8;
+    --blue:#7AB8FF; --green:#4ADE80; --card:#FFFFFF;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--cream);color:var(--ink);font-family:'Space Grotesk',sans-serif;padding:24px 16px 64px}
+  .wrap{max-width:880px;margin:0 auto}
+  header{text-align:center;margin-bottom:28px}
+  header h1{font-size:clamp(30px,6vw,46px);font-weight:700;line-height:1.1}
+  header h1 .hl{background:var(--yellow);padding:0 10px;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);display:inline-block;transform:rotate(-1deg)}
+  header p{font-family:'Caveat',cursive;font-size:26px;margin-top:12px;color:#333}
+  .card{background:var(--card);border:2px solid var(--ink);box-shadow:6px 6px 0 var(--ink);padding:22px;margin-bottom:28px}
+  .card h2{font-size:22px;margin-bottom:6px}
+  .card h2 .tag{font-family:'Space Mono',monospace;font-size:11px;background:var(--ink);color:var(--cream);padding:3px 8px;vertical-align:middle;margin-right:8px;letter-spacing:1px}
+  .card .desc{color:#444;font-size:14.5px;margin-bottom:16px;line-height:1.5}
+  label{font-family:'Space Mono',monospace;font-size:12px;letter-spacing:1px;display:block;margin-bottom:6px}
+  input[type="date"],input[type="number"]{font-family:'Space Mono',monospace;font-size:17px;padding:10px 12px;border:2px solid var(--ink);background:var(--cream);width:100%;max-width:280px}
+  input[type="range"]{width:100%;max-width:420px;accent-color:var(--ink);height:32px}
+  .nowbox{display:flex;flex-wrap:wrap;gap:14px;margin-top:18px}
+  .stat{border:2px solid var(--ink);padding:12px 16px;min-width:150px;flex:1}
+  .stat .big{font-size:30px;font-weight:700;line-height:1.1}
+  .stat .lbl{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:1px;color:#555;margin-top:4px}
+  .stat.y{background:var(--yellow)} .stat.b{background:var(--blue)} .stat.g{background:var(--green)} .stat.p{background:var(--pink)}
+  .tablewrap{overflow-y:auto;max-height:430px;border:2px solid var(--ink)}
+  table{width:100%;border-collapse:collapse;font-size:15px}
+  th{font-family:'Space Mono',monospace;font-size:11.5px;letter-spacing:1px;text-align:left;background:var(--ink);color:var(--cream);padding:9px 12px;position:sticky;top:0}
+  td{padding:8px 12px;border-bottom:1px solid #e3ddcf}
+  tr:nth-child(even) td{background:#FFFBF2}
+  tr.now td{background:var(--yellow);font-weight:700}
+  tr:hover td{background:#fdf3d0}
+  tr.now:hover td{background:var(--yellow)}
+  .chip{display:inline-block;font-family:'Space Mono',monospace;font-size:10.5px;border:1.5px solid var(--ink);padding:1px 7px;margin-left:6px;background:var(--pink);vertical-align:middle}
+  .chip.blue{background:var(--blue)} .chip.green{background:var(--green)} .chip.yellow{background:var(--yellow)}
+  .sliderrow{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+  .sliderrow .val{font-size:34px;font-weight:700;background:var(--yellow);border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);padding:2px 14px;min-width:86px;text-align:center}
+  .note{font-size:13.5px;color:#444;line-height:1.6;background:#FFFBF2;border:2px dashed var(--ink);padding:12px 14px;margin-top:16px}
+  .scen td:first-child{font-weight:700}
+  footer{text-align:center;font-family:'Caveat',cursive;font-size:22px;color:#555;margin-top:8px}
+  @media(max-width:560px){ .stat{min-width:120px} td,th{padding:7px 8px} table{font-size:13.5px} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Kalkulator <span class="hl">Umur &amp; Anak</span></h1>
+    <p>umur kamu tahun berapa aja, plus simulasi umur anak — sinkron dua generasi</p>
+  </header>
+
+  <section class="card">
+    <h2><span class="tag">LANGKAH 1</span>Tanggal Lahir Kamu</h2>
+    <p class="desc">Ubah tanggal lahirnya, semua tabel di bawah otomatis ngikutin.</p>
+    <label for="dob">TANGGAL LAHIR</label>
+    <input type="date" id="dob" value="2002-04-12" min="1930-01-01" max="2035-12-31">
+    <div class="nowbox">
+      <div class="stat y"><div class="big" id="ageNow">–</div><div class="lbl">UMUR SEKARANG</div></div>
+      <div class="stat b"><div class="big" id="nextBday">–</div><div class="lbl">ULANG TAHUN BERIKUTNYA</div></div>
+      <div class="stat g"><div class="big" id="daysLived">–</div><div class="lbl">HARI SUDAH HIDUP</div></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2><span class="tag">TABEL</span>Umur Kamu di Tiap Tahun</h2>
+    <p class="desc">Umur = umur yang kamu capai di ulang tahunmu pada tahun itu. Baris kuning = tahun ini.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>TAHUN</th><th>UMUR</th><th>FASE / CATATAN</th></tr></thead>
+      <tbody id="ageTable"></tbody>
+    </table></div>
+  </section>
+
+  <section class="card">
+    <h2><span class="tag">LANGKAH 2</span>Simulasi Punya Anak</h2>
+    <p class="desc">Geser: kamu mau punya anak di umur berapa? Tabel di bawahnya nyinkronin umur kamu vs umur anak tahun demi tahun.</p>
+    <label>UMUR KAMU SAAT PUNYA ANAK</label>
+    <div class="sliderrow">
+      <input type="range" id="childAge" min="18" max="45" value="30">
+      <div class="val"><span id="childAgeVal">30</span> th</div>
+    </div>
+    <div class="nowbox">
+      <div class="stat p"><div class="big" id="childBorn">–</div><div class="lbl">ANAK LAHIR TAHUN</div></div>
+      <div class="stat b"><div class="big" id="youWhen18">–</div><div class="lbl">UMUR KAMU SAAT ANAK 18 TH (DEWASA)</div></div>
+      <div class="stat g"><div class="big" id="youWhen25">–</div><div class="lbl">UMUR KAMU SAAT ANAK 25 TH</div></div>
+    </div>
+    <div class="note" id="idealNote"></div>
+  </section>
+
+  <section class="card">
+    <h2><span class="tag">SINKRON</span>Umur Kamu vs Umur Anak</h2>
+    <p class="desc">Dari tahun anak lahir sampai anak umur 30 — kelihatan kamu umur berapa di tiap fase hidup anak.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>TAHUN</th><th>UMUR KAMU</th><th>UMUR ANAK</th><th>FASE ANAK</th></tr></thead>
+      <tbody id="syncTable"></tbody>
+    </table></div>
+  </section>
+
+  <section class="card">
+    <h2><span class="tag">BANDING</span>Skenario Lainnya</h2>
+    <p class="desc">Kalau punya anak di umur lain, begini perbandingannya — umur kamu saat anak mencapai fase-fase penting.</p>
+    <div class="tablewrap" style="max-height:none"><table class="scen">
+      <thead><tr><th>PUNYA ANAK DI UMUR</th><th>ANAK LAHIR</th><th>KAMU SAAT ANAK SD (6)</th><th>KAMU SAAT ANAK DEWASA (18)</th><th>KAMU SAAT ANAK 25</th></tr></thead>
+      <tbody id="scenTable"></tbody>
+    </table></div>
+    <div class="note">
+      <b>Soal "ideal" — ini pertimbangan umum, bukan aturan:</b> secara biologis, rentang 20–35 tahun umumnya dianggap masa subur terbaik. Di luar itu, yang paling menentukan justru kesiapan: finansial, mental, dan support system. Punya anak lebih muda = energi lebih besar &amp; umurmu masih relatif muda saat anak dewasa; lebih matang = biasanya finansial &amp; emosi lebih stabil. Nggak ada jawaban tunggal — pakai tabel di atas buat nimbang versi kamu sendiri.
+    </div>
+  </section>
+
+  <footer>dibuat pakai tangan &amp; kopi — Remike Dev</footer>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const today = new Date(); today.setHours(0,0,0,0);
+
+function phase(age){
+  if(age===0) return ['Baru lahir','yellow'];
+  if(age<=5) return ['Balita',''];
+  if(age<=12) return ['Anak — SD',''];
+  if(age<=15) return ['Remaja — SMP',''];
+  if(age<=18) return ['Remaja — SMA',''];
+  if(age<=24) return ['Dewasa muda',''];
+  if(age<=39) return ['Dewasa',''];
+  if(age<=59) return ['Matang',''];
+  return ['Lansia',''];
+}
+function chip(age){
+  const map = {6:'MASUK SD',13:'MASUK SMP',16:'MASUK SMA',17:'PUNYA KTP',18:'DEWASA',21:'21!',25:'SEPEREMPAT ABAD',30:'KEPALA TIGA',40:'KEPALA EMPAT',50:'SETENGAH ABAD',60:'UMUM NYA PENSIUN',65:'65!',75:'75!',100:'SATU ABAD'};
+  return map[age] ? `<span class="chip">${map[age]}</span>` : '';
+}
+function childPhase(age){
+  if(age===0) return ['Baru lahir','yellow'];
+  if(age<=5) return ['Balita',''];
+  if(age===6) return ['Masuk SD','green'];
+  if(age<=12) return ['SD',''];
+  if(age===13) return ['Masuk SMP','green'];
+  if(age<=15) return ['SMP',''];
+  if(age===16) return ['Masuk SMA','green'];
+  if(age<=17) return ['SMA',''];
+  if(age===18) return ['Dewasa — lulus SMA kisarannya','pink'];
+  if(age<=22) return ['Kuliah kisarannya',''];
+  if(age===23) return ['Lulus kuliah kisarannya','blue'];
+  if(age<=29) return ['Dewasa muda — mandiri',''];
+  return ['Dewasa',''];
+}
+function fmt(n){ return n.toLocaleString('id-ID'); }
+
+function render(){
+  const dobVal = $('dob').value;
+  if(!dobVal) return;
+  const dob = new Date(dobVal + 'T00:00:00');
+  const by = dob.getFullYear();
+
+  // umur sekarang (persis)
+  let age = today.getFullYear() - by;
+  const had = (today.getMonth() > dob.getMonth()) || (today.getMonth() === dob.getMonth() && today.getDate() >= dob.getDate());
+  if(!had) age--;
+  let months = today.getMonth() - dob.getMonth() - ((today.getDate() < dob.getDate()) ? 1 : 0);
+  if(months < 0) months += 12;
+  $('ageNow').textContent = age + ' th ' + months + ' bln';
+
+  let next = new Date(today.getFullYear(), dob.getMonth(), dob.getDate());
+  if(next < today) next = new Date(today.getFullYear()+1, dob.getMonth(), dob.getDate());
+  const days = Math.round((next - today)/86400000);
+  $('nextBday').textContent = days === 0 ? 'HARI INI!' : days + ' hari lagi';
+  $('daysLived').textContent = fmt(Math.floor((today - dob)/86400000)) + ' hari';
+
+  // tabel umur per tahun
+  const curY = today.getFullYear();
+  let rows = '';
+  for(let y = by; y <= by + 90; y++){
+    const a = y - by;
+    const [ph] = phase(a);
+    rows += `<tr class="${y===curY?'now':''}"><td><b>${y}</b></td><td>${a} tahun</td><td>${ph}${chip(a)}</td></tr>`;
+  }
+  $('ageTable').innerHTML = rows;
+
+  // simulasi anak
+  const ca = parseInt($('childAge').value, 10);
+  $('childAgeVal').textContent = ca;
+  const bornY = by + ca;
+  $('childBorn').textContent = bornY;
+  $('youWhen18').textContent = (ca + 18) + ' th (' + (bornY + 18) + ')';
+  $('youWhen25').textContent = (ca + 25) + ' th (' + (bornY + 25) + ')';
+  $('idealNote').innerHTML = `Punya anak di umur <b>${ca}</b> → anak lahir <b>${bornY}</b>. Anakmu masuk SD saat kamu <b>${ca+6} th</b>, dewasa (18) saat kamu <b>${ca+18} th</b> (${bornY+18}), dan umur 25 saat kamu <b>${ca+25} th</b> (${bornY+25}).`;
+
+  let srows = '';
+  for(let y = bornY; y <= bornY + 30; y++){
+    const kid = y - bornY;
+    const [ph, cls] = childPhase(kid);
+    const c = cls ? `<span class="chip ${cls}">${ph.toUpperCase()}</span>` : ph;
+    srows += `<tr class="${y===curY?'now':''}"><td><b>${y}</b></td><td>${y - by} tahun</td><td>${kid} tahun</td><td>${c}</td></tr>`;
+  }
+  $('syncTable').innerHTML = srows;
+
+  // skenario
+  const scen = [25, 28, 30, 33, 35];
+  $('scenTable').innerHTML = scen.map(s =>
+    `<tr class="${s===ca?'now':''}"><td>${s} tahun</td><td>${by+s}</td><td>${s+6} th</td><td>${s+18} th</td><td>${s+25} th</td></tr>`
+  ).join('');
+}
+
+$('dob').addEventListener('change', render);
+$('childAge').addEventListener('input', render);
+render();
+</script>
+</body>
+</html>
